@@ -5,21 +5,23 @@
 A free screensaver and home screen for Android TV: 171 paintings, shown in 4K, chosen to suit the hour, the weather and the
 season.
 
-![Krishna Lifts Mount Govardhan on the home screen](docs/images/home.jpg)
+![Nine paintings from the collection: Caillebotte, a Pahari Holi scene, Monet, Kano Motonobu, Seurat, Kandinsky, Church, Andrieu and Turner](docs/images/collection.jpg)
+
+From Monet, Turner and Kandinsky to Japanese ink and Indian miniatures.
 
 | | |
 |---|---|
-| ![Krishna Celebrates Holi](docs/images/screensaver-holi.jpg) | ![Monet, Rocks at Port-Goulphar](docs/images/screensaver-monet.jpg) |
-| ![Krishna Summoning the Cows](docs/images/screensaver-krishna.jpg) | ![Bellows, Love of Winter](docs/images/screensaver-winter.jpg) |
+| ![Monet, Rocks at Port-Goulphar](docs/images/screensaver-monet.jpg) | ![Kandinsky, Painting with Troika](docs/images/screensaver-kandinsky.jpg) |
+| ![The home screen, with Krishna Lifts Mount Govardhan](docs/images/home.jpg) | ![Bellows, Love of Winter](docs/images/screensaver-winter.jpg) |
 
-*Screenshots from a real TV, with the place name replaced.*
+*Top: some of the collection. Below: screenshots from a real TV, with the place name replaced.*
 
 ## What it does
 
 - **Follows the day.** Mist in the morning, bright scenes by day, sunsets in the evening, moonlight at night, timed by the
   real sunrise and sunset where you live. The screensaver also dims and warms after dark.
-- **A new exhibition every Monday.** Twelve of them, from *Winter* and *Claude Monet* to *Courts of India* and
-  *The World of Krishna*.
+- **A new exhibition every Monday.** Twelve of them, including *Winter*, *Claude Monet*, *Paris and the Seine*,
+  *Venice and Italy*, *American Skies* and *Courts of India*.
 - **Knows when it is raining.** Storms and monsoon paintings come out when it rains in your town.
 - **Celebrates.** Holi, Ram Navami, Janmashtami, Ganesh Chaturthi, Dussehra, Diwali, Christmas and India's national days
   have their own paintings. Dates are worked out from the sun and moon up to 2035; regional calendars can differ by a day.
