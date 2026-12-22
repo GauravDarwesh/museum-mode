@@ -20,7 +20,7 @@
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 
     <application
-        android:label="Jharokha"
+        android:label="Museum Mode"
         android:icon="@drawable/icon"
         android:banner="@drawable/banner"
         android:theme="@style/Art"
@@ -32,7 +32,7 @@
         <service
             android:name=".ArtDream"
             android:exported="true"
-            android:label="Jharokha"
+            android:label="Museum Mode"
             android:icon="@drawable/icon"
             android:permission="android.permission.BIND_DREAM_SERVICE">
             <intent-filter>
@@ -46,7 +46,7 @@
         <activity
             android:name=".ArtActivity"
             android:exported="true"
-            android:label="Jharokha"
+            android:label="Museum Mode"
             android:launchMode="singleTask"
             android:excludeFromRecents="true"
             android:screenOrientation="landscape"
@@ -60,7 +60,7 @@
         <activity
             android:name=".GalleryHome"
             android:exported="true"
-            android:label="Jharokha Home"
+            android:label="Museum Mode Home"
             android:launchMode="singleTask"
             android:stateNotNeeded="true"
             android:excludeFromRecents="true"
@@ -92,7 +92,7 @@
         <service
             android:name=".MediaListener"
             android:exported="true"
-            android:label="Jharokha now playing"
+            android:label="Museum Mode now playing"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />

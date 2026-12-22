@@ -9,7 +9,7 @@ import json, os, subprocess, sys, time, urllib.parse
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__))
-AGENT = "jharokha/1.0 (open-source art TV)"
+AGENT = "museum-mode/1.0 (open-source art TV)"
 
 def curl(url, out=None, t=120):
     r = subprocess.run(["curl", "-sfL", "-m", str(t), "-A", AGENT, "-H", "AIC-User-Agent: " + AGENT, *(["-o", out] if out else []), url], capture_output=True)

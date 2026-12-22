@@ -1,9 +1,9 @@
-# Jharokha
+# Museum Mode
 
-**Turn an ordinary Android TV into a window onto art.**
+**Your TV becomes a museum when you're not watching it.**
 
-A *jharokha* is the carved, overhanging window of Rajasthani and Mughal palaces. This one is a free screensaver and home
-screen for Android TV: 171 paintings, shown in 4K, chosen to suit the hour, the weather and the season.
+A free screensaver and home screen for Android TV: 171 paintings, shown in 4K, chosen to suit the hour, the weather and the
+season.
 
 ![Krishna Lifts Mount Govardhan on the home screen](docs/images/home.jpg)
 
@@ -45,11 +45,11 @@ Python 3.10+, `curl`, and `ffmpeg` with libx265.
 1. **On the TV**, open Settings → Device Preferences → About and press *Build* seven times. Then, in Developer options, turn on
    *USB debugging* (and *Network debugging* if it is there). Find the TV's address under Settings → Network.
 
-2. **Get the code and the app.** Put `jharokha.apk` from the [Releases page](https://github.com/GauravDarwesh/jharokha/releases)
+2. **Get the code and the app.** Put `museum-mode.apk` from the [Releases page](https://github.com/GauravDarwesh/museum-mode/releases)
    into a folder called `dist`.
 
    ```sh
-   git clone https://github.com/GauravDarwesh/jharokha && cd jharokha
+   git clone https://github.com/GauravDarwesh/museum-mode && cd museum-mode
    python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
    cp config.example.json config.json      # then put your own town in it
    ```
@@ -84,7 +84,7 @@ The art appears after 10 idle minutes. **Left** and **Right** change the paintin
 To build the app yourself (JDK 21 and the Android SDK): `sh scripts/build-apk.sh`. Tests: `cd tv/android && ./gradlew testDebugUnitTest`.
 
 **AirPlay:** with `--now-playing`, songs from an AirPlay receiver appear under the painting. On TVs whose firmware stops apps
-from starting by themselves, Jharokha also wakes [android-airplay-server](https://github.com/jqssun/android-airplay-server) if you have installed it.
+from starting by themselves, Museum Mode also wakes [android-airplay-server](https://github.com/jqssun/android-airplay-server) if you have installed it.
 
 ## Privacy
 
@@ -94,7 +94,7 @@ the notes about your TV stay on your computer; git ignores them. Turn debugging 
 
 ## Credits
 
-- **[Any TV Art](https://github.com/Seagey/any-tv-art) by Seagey** (MIT). Jharokha grew from its Android app. The screensaver
+- **[Any TV Art](https://github.com/Seagey/any-tv-art) by Seagey** (MIT). Museum Mode grew from its Android app. The screensaver
   service, sun and dimming calculations and build setup began there, and it is well worth a look for Samsung Art Mode.
 - **Paintings:** [Art Institute of Chicago](https://www.artic.edu/open-access) and
   [Cleveland Museum of Art](https://www.clevelandart.org/open-access), marked public domain or CC0 by the museums, and Raja Ravi

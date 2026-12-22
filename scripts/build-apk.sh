@@ -1,6 +1,6 @@
 #!/bin/sh
-# Builds the Jharokha Android TV app (release APK) and prints where it is.
-#   dist/jharokha.apk
+# Builds the Museum Mode Android TV app (release APK) and prints where it is.
+#   dist/museum-mode.apk
 #
 # Needs JDK 21 and the Android SDK with platform 34 and build tools 34. Gradle itself is not
 # needed: the wrapper (tv/android/gradlew) fetches it.
@@ -29,6 +29,6 @@ export JAVA_HOME
 
 mkdir -p "$ROOT/dist"
 "$ROOT/tv/android/gradlew" -p "$ROOT/tv/android" --no-daemon -q clean assembleRelease
-cp "$ROOT/tv/android/app/build/outputs/apk/release/app-release.apk" "$ROOT/dist/jharokha.apk"
+cp "$ROOT/tv/android/app/build/outputs/apk/release/app-release.apk" "$ROOT/dist/museum-mode.apk"
 echo "Built:"
-echo "  $ROOT/dist/jharokha.apk  sha256 $(shasum -a 256 "$ROOT/dist/jharokha.apk" | cut -d' ' -f1)"
+echo "  $ROOT/dist/museum-mode.apk  sha256 $(shasum -a 256 "$ROOT/dist/museum-mode.apk" | cut -d' ' -f1)"

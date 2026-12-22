@@ -1,11 +1,11 @@
 #!/bin/sh
-# Installs Jharokha on a TV and makes it the screensaver. Writes down the old settings first, for undo.sh.
+# Installs Museum Mode on a TV and makes it the screensaver. Writes down the old settings first, for undo.sh.
 # Usage: sh setup.sh <tv address> [--home] [--now-playing]
 #   --home         also use it as the TV's home screen
 #   --now-playing  let it see which song is playing (AirPlay, music apps), to show it and quiet the radio
 set -e
 cd "$(dirname "$0")"; TV="$1"; [ -n "$TV" ] || { sed -n 2,6p "$0"; exit 1; }; shift
-APK=dist/jharokha.apk; [ -f "$APK" ] || { echo "Put jharokha.apk in dist/ (from the Releases page), or run: sh scripts/build-apk.sh"; exit 1; }
+APK=dist/museum-mode.apk; [ -f "$APK" ] || { echo "Put museum-mode.apk in dist/ (from the Releases page), or run: sh scripts/build-apk.sh"; exit 1; }
 [ -f config.json ] || { echo "First: cp config.example.json config.json, then put your town in it."; exit 1; }
 export ANDROID_SERIAL="$TV:5555"; A=app.anytvart; D=/sdcard/Android/data/$A/files; B="data/before-$TV.txt"
 adb connect "$ANDROID_SERIAL"; adb shell true || { echo "Choose Allow on the TV, then run this again."; exit 1; }

@@ -10,8 +10,8 @@ android {
         applicationId = "app.anytvart"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
     // Test builds: when ANYTVART_KEYSTORE names a keystore (a debug-style key, alias androiddebugkey,
     // password android), release builds are signed with it. Otherwise the standard debug key is used,
