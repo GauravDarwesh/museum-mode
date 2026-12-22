@@ -1,0 +1,21 @@
+# your own settings and notes about your TV
+/config.json
+/data/
+
+# downloaded paintings and the clips made from them
+/art/src/
+/art/src4k/
+/art/tv/
+
+.venv/
+__pycache__/
+build/
+dist/
+.gradle/
+.kotlin/
+local.properties
+*.keystore
+*.jks
+.DS_Store
+.idea/
+.vscode/

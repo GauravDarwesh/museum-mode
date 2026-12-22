@@ -1,0 +1,16 @@
+{
+  "place": {
+    "name": "Delhi",
+    "latitude": 28.61,
+    "longitude": 77.21
+  },
+  "timezone": "Asia/Kolkata",
+  "date_order": "day-month",
+  "units": "celsius",
+  "rotate_minutes": 15,
+  "music_url": "https://stream.srg-ssr.ch/m/rsc_de/mp3_128",
+  "music_volume": 0.5,
+  "indian_music_url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8",
+  "indian_music_name": "All India Radio - Raagam, Indian classical",
+  "indian_music_gain": 0.42
+}

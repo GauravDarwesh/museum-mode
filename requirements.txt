@@ -1,0 +1,3 @@
+numpy
+pillow
+ephem  # only for art/collection.py, which works out festival dates
